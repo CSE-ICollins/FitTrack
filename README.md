@@ -202,15 +202,6 @@ Summary of code added:
 - Screen-reader content descriptions
 - Wear OS companion screen with steps, activity status, and goal progress ring
 
-## Screenshots To Include
-
-Add screenshots here before submitting:
-
-- Phone dashboard screen
-- Phone settings screen showing large text or high contrast mode
-- Phone activity tracking screen after pressing `Start Activity`
-- Watch screen showing steps, activity, and goal progress
-
 ## Short Reflection
 
 Using AI helped me organize the app into phone, watch, and shared modules. It also helped me add accessibility features that I might have forgotten, such as screen-reader labels, high contrast mode, large text mode, and large buttons. The AI helped turn the app idea into working Android code while still matching the assignment requirements.
@@ -289,15 +280,6 @@ The following fixes were made:
 - Restored FitTrack phone and watch app files
 - Restored FitTrack permissions for GPS, step tracking, and activity recognition
 - Updated the Wear OS manifest activity declaration
-
-## Final Working Screenshot
-
-Add screenshots here before submitting:
-
-- Android Studio successfully syncing the project
-- The FitTrack phone app running
-- The FitTrack watch app running
-- The Wear OS screen showing steps and goal progress
 
 ## Short Reflection
 
