@@ -4,6 +4,10 @@
 
 FitTrack is a fitness tracking application for Android phones and Wear OS watches. It helps users monitor daily movement while focusing on accessibility, inclusivity, and real-time sensor data.
 
+## Video
+https://youtu.be/ze1-uVmPm1g
+https://youtube.com/shorts/BaeMmijvQiA?feature=share
+
 ## Main Purpose
 
 FitTrack helps users track:
